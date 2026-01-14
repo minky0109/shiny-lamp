@@ -103,5 +103,4 @@ if file_origin and file_new:
                 st.markdown(f"<div style='border:1px solid #ddd; padding:15px; border-radius:10px; background-color:white; color:black;'>{highlighted_origin}</div>", unsafe_allow_html=True)
             
             st.write(f"💡 **분석 결과:** 두 문항은 약 **{row['유사도']}%** 일치합니다.")
-
-        st.write(f"최종 유사도 점수: **{row['유사도(%)']}%**")
+            
